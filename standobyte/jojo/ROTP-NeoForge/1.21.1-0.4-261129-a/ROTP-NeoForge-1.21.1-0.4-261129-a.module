@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "standobyte.jojo",
+    "module": "ROTP-NeoForge",
+    "version": "1.21.1-0.4-261129-a",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ROTP-NeoForge-1.21.1-0.4-261129-a.jar",
+          "url": "ROTP-NeoForge-1.21.1-0.4-261129-a.jar",
+          "size": 9383885,
+          "sha512": "d3c1fa32e8e2d262a18cddf7a7cb01ae1fea304a10a516c6df927c67ed4579fcee0e34181a3db3bf620e4c3454619bdc5e4b9d0f5c881d5a3473bcc74f30be6b",
+          "sha256": "a78ee505c388932735b100190acdbfd72da55ceeccb98bc346d4871bc9eec754",
+          "sha1": "f85dbe6482419cac794d3dfdef7b2c9a195d004c",
+          "md5": "7fc1e506587414ad6c6a2423b7e8c56e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.neoforged",
+          "module": "neoforge",
+          "version": {
+            "requires": "21.1.262"
+          }
+        },
+        {
+          "group": "team.unnamed",
+          "module": "mocha",
+          "version": {
+            "strictly": "[3.0.0, 3.1.0)",
+            "requires": "[3.0.0, 3.1.0)",
+            "prefers": "3.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ROTP-NeoForge-1.21.1-0.4-261129-a.jar",
+          "url": "ROTP-NeoForge-1.21.1-0.4-261129-a.jar",
+          "size": 9383885,
+          "sha512": "d3c1fa32e8e2d262a18cddf7a7cb01ae1fea304a10a516c6df927c67ed4579fcee0e34181a3db3bf620e4c3454619bdc5e4b9d0f5c881d5a3473bcc74f30be6b",
+          "sha256": "a78ee505c388932735b100190acdbfd72da55ceeccb98bc346d4871bc9eec754",
+          "sha1": "f85dbe6482419cac794d3dfdef7b2c9a195d004c",
+          "md5": "7fc1e506587414ad6c6a2423b7e8c56e"
+        }
+      ]
+    }
+  ]
+}
