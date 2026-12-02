@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "standobyte.jojo",
+    "module": "ROTP-NeoForge",
+    "version": "1.21.1-0.4.0.1-261129-a",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ROTP-NeoForge-1.21.1-0.4.0.1-261129-a.jar",
+          "url": "ROTP-NeoForge-1.21.1-0.4.0.1-261129-a.jar",
+          "size": 9385687,
+          "sha512": "29527bf5679688097a2486c96f7cb1c4b3fb432caf8d313aaa70df37e182595b4e4325b9daa2885ca801a287e020f75d666164384378d8e60c01a32d37e17772",
+          "sha256": "eba102725063ed58ea2fbe14bcc5971b53b06bf26f890b15b47420d9d17278e0",
+          "sha1": "bef9dd6d245de082dd3ed63b95202e7309d981eb",
+          "md5": "e9e16fc8693bb69b2111e9b721d646f8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.neoforged",
+          "module": "neoforge",
+          "version": {
+            "requires": "21.1.262"
+          }
+        },
+        {
+          "group": "team.unnamed",
+          "module": "mocha",
+          "version": {
+            "strictly": "[3.0.0, 3.1.0)",
+            "requires": "[3.0.0, 3.1.0)",
+            "prefers": "3.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ROTP-NeoForge-1.21.1-0.4.0.1-261129-a.jar",
+          "url": "ROTP-NeoForge-1.21.1-0.4.0.1-261129-a.jar",
+          "size": 9385687,
+          "sha512": "29527bf5679688097a2486c96f7cb1c4b3fb432caf8d313aaa70df37e182595b4e4325b9daa2885ca801a287e020f75d666164384378d8e60c01a32d37e17772",
+          "sha256": "eba102725063ed58ea2fbe14bcc5971b53b06bf26f890b15b47420d9d17278e0",
+          "sha1": "bef9dd6d245de082dd3ed63b95202e7309d981eb",
+          "md5": "e9e16fc8693bb69b2111e9b721d646f8"
+        }
+      ]
+    }
+  ]
+}
